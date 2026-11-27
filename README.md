@@ -12,32 +12,7 @@ My goal is to become a product manager.
 
 [![Home](https://img.shields.io/badge/-Home-111111?style=flat-square&logo=safari&logoColor=white)](https://wangzehan.com/)[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/WZehan)[![Bilibili](https://img.shields.io/badge/-Bilibili-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/37630472)[![X](https://img.shields.io/badge/-zehan2003-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/zehan2003)[![Blog](https://img.shields.io/badge/-Blog-FF5722?style=flat-square&logo=rss&logoColor=white)](https://blog.wangzehan.com)
 
-## Carplay Log
-
-### VW Clock
-
-A recreation of three digital clock styles found in Volkswagen infotainment systems.
-
-- [Source code](https://github.com/WZehan/vw-clock)
-- [Video demo on YouTube](https://www.youtube.com/watch?v=CmAB6F3wauc)
-
-### Sound Visualizer
-
-An audio visualizer for Android car head units, designed to remain compatible with Android 5.1.
-
-- [Source code](https://github.com/WZehan/Sound-Visualizer)
-- [Video demo on YouTube](https://www.youtube.com/watch?v=b3JnN11VQL8)
-
-<!-- Add future car projects or video logs below this line. Suggested format:
-### Project or Video Title
-
-A short English description.
-
-- [Project page](https://example.com)
-- [Video](https://example.com)
--->
-
-## CityU
+## CityUHK
 
 ### CityU Panorama Navigation
 
@@ -78,6 +53,31 @@ A WeChat Mini Program created for WIT's Turing Academy.
 - [Defense vlog](https://v.douyin.com/EtK4UhU5Lm4/)
 
 <!-- Add future WIT projects below this line using the same structure. -->
+
+## Carplay Log
+
+### VW Clock
+
+A recreation of three digital clock styles found in Volkswagen infotainment systems.
+
+- [Source code](https://github.com/WZehan/vw-clock)
+- [Video demo on YouTube](https://www.youtube.com/watch?v=CmAB6F3wauc)
+
+### Sound Visualizer
+
+An audio visualizer for Android car head units, designed to remain compatible with Android 5.1.
+
+- [Source code](https://github.com/WZehan/Sound-Visualizer)
+- [Video demo on YouTube](https://www.youtube.com/watch?v=b3JnN11VQL8)
+
+<!-- Add future car projects or video logs below this line. Suggested format:
+### Project or Video Title
+
+A short English description.
+
+- [Project page](https://example.com)
+- [Video](https://example.com)
+-->
 
 ## Other Products
 

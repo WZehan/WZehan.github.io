@@ -18,32 +18,7 @@ permalink: /zh/
 
 [![个人主页](https://img.shields.io/badge/-Home-111111?style=flat-square&logo=safari&logoColor=white)](https://wangzehan.com/)[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/WZehan)[![哔哩哔哩](https://img.shields.io/badge/-Bilibili-00A1D6?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/37630472)[![X](https://img.shields.io/badge/-zehan2003-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/zehan2003)[![博客](https://img.shields.io/badge/-Blog-FF5722?style=flat-square&logo=rss&logoColor=white)](https://blog.wangzehan.com)
 
-## 玩车日志
-
-### VW Clock
-
-复刻大众中控车机中的三款数字时钟样式。
-
-- [源代码](https://github.com/WZehan/vw-clock)
-- [视频演示](https://www.bilibili.com/video/BV1Qyj36fEBF)
-
-### Sound Visualizer
-
-面向安卓车机的音频可视化软件，兼容 Android 5.1。
-
-- [源代码](https://github.com/WZehan/Sound-Visualizer)
-- [视频演示](https://www.bilibili.com/video/BV1ybh76NEP7)
-
-<!-- 在此行下方添加新的玩车项目或视频日志。建议格式：
-### 项目或视频标题
-
-一段简短的中文介绍。
-
-- [项目页面](https://example.com)
-- [视频](https://example.com)
--->
-
-## CityU
+## CityUHK
 
 ### CityU Panorama Navigation
 
@@ -84,6 +59,31 @@ permalink: /zh/
 - [答辩 Vlog](https://v.douyin.com/EtK4UhU5Lm4/)
 
 <!-- 在此行下方使用相同结构添加新的 WIT 项目。 -->
+
+## 玩车日志
+
+### VW Clock
+
+复刻大众中控车机中的三款数字时钟样式。
+
+- [源代码](https://github.com/WZehan/vw-clock)
+- [视频演示](https://www.bilibili.com/video/BV1Qyj36fEBF)
+
+### Sound Visualizer
+
+面向安卓车机的音频可视化软件，兼容 Android 5.1。
+
+- [源代码](https://github.com/WZehan/Sound-Visualizer)
+- [视频演示](https://www.bilibili.com/video/BV1ybh76NEP7)
+
+<!-- 在此行下方添加新的玩车项目或视频日志。建议格式：
+### 项目或视频标题
+
+一段简短的中文介绍。
+
+- [项目页面](https://example.com)
+- [视频](https://example.com)
+-->
 
 ## 其他产品
 
