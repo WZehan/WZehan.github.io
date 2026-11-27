@@ -39,6 +39,12 @@ A short English description.
 
 ## CityU
 
+### CityU Panorama Navigation
+
+Explore the CityU campus through interactive panoramas, Chinese and English place search, and route planning.
+
+- [Open CityU Panorama Navigation](https://cityu-panorama-navigation.wangzehan.com)
+
 ### CityU Toolbox
 
 A growing collection of practical tools for students at City University of Hong Kong.
@@ -74,6 +80,13 @@ A WeChat Mini Program created for WIT's Turing Academy.
 <!-- Add future WIT projects below this line using the same structure. -->
 
 ## Other Products
+
+### CrossLog
+
+A cross-border commute journal for Hong Kong–Shenzhen and Macau–Zhuhai travel. Record border crossings, transport expenses, and daily notes, and review days abroad and overnight stays.
+
+- [Product page](https://crosslog.wangzehan.com)
+- [Download on the App Store](https://apps.apple.com/cn/app/id6815656554)
 
 ### BiliPod
 

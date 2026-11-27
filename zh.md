@@ -45,6 +45,12 @@ permalink: /zh/
 
 ## CityU
 
+### CityU Panorama Navigation
+
+香港城市大学全景导航，支持交互式全景浏览、中英文地点搜索和路线规划。
+
+- [打开 CityU Panorama Navigation](https://cityu-panorama-navigation.wangzehan.com)
+
 ### CityU Toolbox
 
 面向香港城市大学学生、持续更新的实用工具箱。
@@ -80,6 +86,13 @@ permalink: /zh/
 <!-- 在此行下方使用相同结构添加新的 WIT 项目。 -->
 
 ## 其他产品
+
+### 过关迹 CrossLog
+
+为港深、澳珠跨境通勤设计的手账，记录通关、交通支出和日常手记，分别统计境外自然日与过夜数。
+
+- [产品宣传页](https://crosslog.wangzehan.com)
+- [App Store 下载](https://apps.apple.com/cn/app/id6815656554)
 
 ### BiliPod
 
